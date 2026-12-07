@@ -164,8 +164,8 @@
     "heading": "Kebijakan privasi",
     "subtitle": "Kebijakan ini menjelaskan apa yang disimpan aplikasi Mistwick Vigil saat ini di perangkatmu, cara aplikasi memilih bahasa awal, dan apa yang terjadi saat kamu membuka halaman yang dihosting secara daring ini.",
     "meta": [
-      "Versi dokumen 1.1",
-      "Berlaku 23 November 2026",
+      "Versi dokumen 1.2",
+      "Berlaku mulai 7 Desember 2026",
       "Berlaku untuk aplikasi Android dan situs web ini"
     ],
     "tocTitle": "Di halaman ini",
@@ -185,7 +185,7 @@
           },
           {
             "type": "callout",
-            "html": "<strong>Singkatnya:</strong> aplikasi tidak memiliki sistem akun, iklan, analitik perilaku, atau pembelian dalam aplikasi. Pengaturan dan progres permainan disimpan secara lokal. Kami tidak mengoperasikan server permainan yang menerima data simpananmu."
+            "html": "<strong>Singkatnya:</strong> Permainan utama dan simpanan tetap berada di perangkat. Google Play Games menyediakan papan peringkat. Anda dapat memilih untuk membagikan skor."
           }
         ]
       },
@@ -253,7 +253,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Kami tidak mengintegrasikan jaringan iklan, penyedia analitik perilaku, pemroses pembayaran, layanan login media sosial, atau backend permainan yang dioperasikan pengembang ke dalam aplikasi saat ini."
+            "html": "Google Play Games dapat login dengan profil yang ada dan memproses ID pemain, skor, peringkat, dan data teknis untuk mengoperasikan layanan. Layar utama memuat papan peringkat meskipun Ronda Tanpa Akhir terkunci. Jika berbagi diaktifkan, skor Ronda Tanpa Akhir yang terverifikasi dikirim ke Google. Visibilitas mengikuti setelan privasi Play Games. Anda dapat menonaktifkan berbagi melalui menu papan peringkat dan menghapus data game ini melalui setelan Google Play Games. Simpanan dan kunci verifikasi tetap berada di perangkat."
           },
           {
             "type": "p",
@@ -357,8 +357,8 @@
     "heading": "Ketentuan layanan",
     "subtitle": "Ketentuan ini mengatur penggunaan aplikasi Android dan situs web game Mistwick Vigil saat ini olehmu. Harap baca sebelum memasang, mengakses, atau menggunakan game.",
     "meta": [
-      "Versi dokumen 1.1",
-      "Berlaku 23 November 2026",
+      "Versi dokumen 1.2",
+      "Berlaku mulai 7 Desember 2026",
       "Berlaku untuk aplikasi Android dan situs web ini"
     ],
     "tocTitle": "Di halaman ini",
@@ -427,7 +427,8 @@
               "Menggunakan game atau situs web untuk melanggar hukum, melanggar hak orang lain, menyebarkan kode berbahaya, atau mengganggu pengoperasian atau keamanan layanan atau perangkat.",
               "Menyalin, mendistribusikan ulang, menjual, menyewakan, mensublisensikan, menampilkan di depan umum, atau mengeksploitasi konten game yang dilindungi secara komersial tanpa izin, kecuali jika diizinkan secara tegas oleh hukum yang berlaku.",
               "Menghapus pemberitahuan hak, melewati perlindungan teknis, atau menyatakan salinan yang dimodifikasi maupun tidak resmi sebagai game resmi.",
-              "Melakukan rekayasa balik atau mengekstrak kode atau aset game kecuali sejauh pembatasan tersebut dilarang oleh hukum yang berlaku."
+              "Melakukan rekayasa balik atau mengekstrak kode atau aset game kecuali sejauh pembatasan tersebut dilarang oleh hukum yang berlaku.",
+              "Memalsukan skor, mengubah ronde berperingkat atau simpanannya, atau mengganggu verifikasi."
             ]
           }
         ]
@@ -454,7 +455,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Permainan inti dirancang untuk berfungsi secara luring. Membuka kebijakan privasi atau ketentuan layanan yang dihosting secara daring memerlukan koneksi internet. Kami tidak menjamin bahwa halaman daring akan selalu tersedia atau kompatibel dengan setiap browser, WebView, jaringan, atau perangkat."
+            "html": "Papan peringkat online dan dokumen hukum jarak jauh memerlukan koneksi. Jika berbagi diaktifkan, hasil Ronda Tanpa Akhir yang terverifikasi dapat dikirim ke Google Play Games. Hasil yang gagal dalam pemeriksaan di perangkat atau diperoleh sebelum pemeriksaan tersedia dapat dikecualikan. Ketentuan dan setelan privasi Google berlaku."
           },
           {
             "type": "p",

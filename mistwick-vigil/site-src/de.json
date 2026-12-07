@@ -164,8 +164,8 @@
     "heading": "Datenschutzerklärung",
     "subtitle": "Diese Erklärung erläutert, welche Daten die aktuelle App Mistwick Vigil auf deinem Gerät speichert, wie sie die anfängliche Sprache auswählt und was geschieht, wenn du diese extern gehostete Seite öffnest.",
     "meta": [
-      "Dokumentversion 1.1",
-      "Gültig ab 23. November 2026",
+      "Dokumentversion 1.2",
+      "Gültig ab 7. Dezember 2026",
       "Gilt für die Android-App und diese Website"
     ],
     "tocTitle": "Auf dieser Seite",
@@ -185,7 +185,7 @@
           },
           {
             "type": "callout",
-            "html": "<strong>Kurz gesagt:</strong> Die App hat weder ein Kontosystem noch Werbung, Verhaltensanalysen oder In-App-Käufe. Spieleinstellungen und Fortschritt werden lokal gespeichert. Wir betreiben keinen Spielserver, der deine Spielstände empfängt."
+            "html": "<strong>Kurz gesagt:</strong> Das Hauptspiel und Spielstände bleiben auf dem Gerät. Google Play Spiele stellt die Bestenlisten bereit. Du entscheidest, ob du Punkte teilst."
           }
         ]
       },
@@ -253,7 +253,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "In die aktuelle App binden wir keine Werbenetzwerke, Anbieter von Verhaltensanalysen, Zahlungsdienstleister, Anmeldedienste sozialer Netzwerke oder ein vom Entwickler betriebenes Spiel-Backend ein."
+            "html": "Google Play Spiele kann dich mit deinem bestehenden Profil anmelden und zur Bereitstellung des Dienstes deine Spieler-ID, Punktzahlen und Platzierungen sowie technische Daten verarbeiten. Das Hauptmenü ruft Bestenlisten ab, auch wenn die Endloswache gesperrt ist. Wenn du Punkte teilst, gehen geprüfte Ergebnisse der Endloswache an Google. Die Sichtbarkeit hängt von deinen Datenschutzeinstellungen ab. Du kannst das Teilen im Bestenlistenmenü deaktivieren und Spieldaten dieses Spiels in den Einstellungen von Google Play Spiele löschen. Spielstände und der Prüfschlüssel bleiben auf dem Gerät."
           },
           {
             "type": "p",
@@ -357,8 +357,8 @@
     "heading": "Nutzungsbedingungen",
     "subtitle": "Diese Bedingungen regeln deine Nutzung der aktuellen Android-App und Spielwebsite von Mistwick Vigil. Bitte lies sie, bevor du das Spiel installierst, darauf zugreifst oder es nutzt.",
     "meta": [
-      "Dokumentversion 1.1",
-      "Gültig ab 23. November 2026",
+      "Dokumentversion 1.2",
+      "Gültig ab 7. Dezember 2026",
       "Gilt für die Android-App und diese Website"
     ],
     "tocTitle": "Auf dieser Seite",
@@ -427,7 +427,8 @@
               "Das Spiel oder die Website nutzen, um gegen Gesetze zu verstoßen, Rechte anderer zu verletzen, Schadcode zu verbreiten oder den Betrieb oder die Sicherheit eines Dienstes oder Geräts zu beeinträchtigen.",
               "Geschützte Spielinhalte ohne Genehmigung zu kopieren, weiterzuverbreiten, zu verkaufen, zu vermieten, unterzulizenzieren, öffentlich zu zeigen oder kommerziell zu verwerten, es sei denn, geltendes Recht erlaubt dies ausdrücklich.",
               "Rechtehinweise zu entfernen, technische Schutzmaßnahmen zu umgehen oder veränderte beziehungsweise inoffizielle Kopien als offizielles Spiel auszugeben.",
-              "Spielcode oder Spielressourcen zurückzuentwickeln oder zu extrahieren, außer in dem begrenzten Umfang, in dem eine solche Beschränkung nach geltendem Recht unzulässig ist."
+              "Spielcode oder Spielressourcen zurückzuentwickeln oder zu extrahieren, außer in dem begrenzten Umfang, in dem eine solche Beschränkung nach geltendem Recht unzulässig ist.",
+              "Punkte fälschen, gewertete Läufe oder ihre Spielstände manipulieren oder die Überprüfung stören."
             ]
           }
         ]
@@ -454,7 +455,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Das Kernspiel ist für den Offline-Betrieb konzipiert. Das Öffnen der extern gehosteten Datenschutzerklärung oder Nutzungsbedingungen erfordert eine Internetverbindung. Wir garantieren nicht, dass externe Seiten stets verfügbar oder mit jedem Browser, jeder WebView, jedem Netzwerk oder jedem Gerät kompatibel sind."
+            "html": "Online-Bestenlisten und die im Internet bereitgestellten Rechtstexte benötigen eine Verbindung. Beim Teilen können geprüfte Ergebnisse der Endloswache an Google Play Spiele gesendet werden. Läufe, die lokale Prüfungen nicht bestehen oder vor deren Einführung stattfanden, können ausgeschlossen werden. Die Bedingungen und Datenschutzeinstellungen von Google gelten."
           },
           {
             "type": "p",

@@ -164,8 +164,8 @@
     "heading": "Politique de confidentialité",
     "subtitle": "Cette politique explique ce que l'application Mistwick Vigil actuelle stocke sur votre appareil, comment elle sélectionne la langue initiale et ce qui se passe lorsque vous ouvrez cette page hébergée à distance.",
     "meta": [
-      "Version du document 1.1",
-      "En vigueur le 23 novembre 2026",
+      "Version du document 1.2",
+      "En vigueur le 7 décembre 2026",
       "S'applique à l'application Android et à ce site Web"
     ],
     "tocTitle": "Sur cette page",
@@ -185,7 +185,7 @@
           },
           {
             "type": "callout",
-            "html": "<strong>En bref :</strong> l'application n'a pas de système de compte, de publicité, d'analyse comportementale ou d'achats intégrés. Les paramètres de jeu et la progression sont stockés localement. Nous n'exploitons pas de serveur de jeu qui reçoit vos données de sauvegarde."
+            "html": "<strong>En bref :</strong> Le jeu principal et les sauvegardes restent sur votre appareil. Les classements sont fournis par Google Play Jeux. Vous choisissez de partager vos scores."
           }
         ]
       },
@@ -253,7 +253,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Nous n'intégrons pas de réseaux publicitaires, de fournisseurs d'analyses comportementales, de processeurs de paiement, de services de connexion sociale ou de backend de jeu géré par les développeurs dans l'application actuelle."
+            "html": "Google Play Jeux peut vous connecter avec votre profil existant et traiter votre identifiant de joueur, vos scores et classements ainsi que des données techniques nécessaires au service. L’accueil consulte les classements même si Veille sans fin est verrouillée. Si vous activez le partage, vos scores vérifiés de Veille sans fin sont envoyés à Google. Leur visibilité dépend de vos paramètres de confidentialité. Vous pouvez désactiver le partage dans le menu des classements et effacer les données de ce jeu dans les paramètres Google Play Jeux. Les sauvegardes et la clé de vérification restent sur votre appareil."
           },
           {
             "type": "p",
@@ -357,8 +357,8 @@
     "heading": "Conditions d'utilisation",
     "subtitle": "Ces conditions régissent votre utilisation de l’application Android et du site Web du jeu Mistwick Vigil actuels. Veuillez les lire avant d'installer, d'accéder ou d'utiliser le jeu.",
     "meta": [
-      "Version du document 1.1",
-      "En vigueur le 23 novembre 2026",
+      "Version du document 1.2",
+      "En vigueur le 7 décembre 2026",
       "S'applique à l'application Android et à ce site Web"
     ],
     "tocTitle": "Sur cette page",
@@ -427,7 +427,8 @@
               "Utiliser le jeu ou le site Web pour enfreindre la loi, enfreindre les droits d'autrui, distribuer du code malveillant ou interférer avec le fonctionnement ou la sécurité d'un service ou d'un appareil.",
               "Copier, redistribuer, vendre, louer, accorder une sous-licence, afficher publiquement ou exploiter commercialement le contenu du jeu protégé sans autorisation, sauf lorsque la loi applicable le permet expressément.",
               "Supprimez les mentions de droits, contournez la protection technique ou présentez à tort les copies modifiées ou non officielles comme étant le jeu officiel.",
-              "Effectuer une ingénierie inverse ou extraire le code ou les actifs du jeu, sauf dans la mesure limitée où une telle restriction est interdite par la loi applicable."
+              "Effectuer une ingénierie inverse ou extraire le code ou les actifs du jeu, sauf dans la mesure limitée où une telle restriction est interdite par la loi applicable.",
+              "Falsifier des scores, altérer les parties classées ou leurs sauvegardes, ou perturber leur vérification."
             ]
           }
         ]
@@ -454,7 +455,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Le gameplay de base est conçu pour fonctionner hors ligne. L’ouverture de la politique de confidentialité ou des conditions hébergées à distance nécessite une connexion Internet. Nous ne garantissons pas que les pages distantes seront toujours disponibles ou compatibles avec chaque navigateur, WebView, réseau ou appareil."
+            "html": "Les classements et les documents juridiques en ligne nécessitent une connexion. Si vous activez le partage, les résultats vérifiés de Veille sans fin peuvent être envoyés à Google Play Jeux. Les parties qui échouent aux contrôles locaux ou jouées avant leur introduction peuvent être exclues. Les conditions et paramètres de confidentialité de Google s’appliquent."
           },
           {
             "type": "p",

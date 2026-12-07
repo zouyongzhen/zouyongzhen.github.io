@@ -164,8 +164,8 @@
     "heading": "Política de privacidad",
     "subtitle": "Esta política explica qué almacena la aplicación Mistwick Vigil actual en su dispositivo, cómo selecciona el idioma inicial y qué sucede cuando abre esta página alojada de forma remota.",
     "meta": [
-      "Versión del documento 1.1",
-      "A partir del 23 de noviembre de 2026",
+      "Versión del documento 1.2",
+      "Vigente desde el 7 de diciembre de 2026",
       "Se aplica a la aplicación de Android y a este sitio web."
     ],
     "tocTitle": "En esta página",
@@ -185,7 +185,7 @@
           },
           {
             "type": "callout",
-            "html": "<strong>En resumen:</strong> la aplicación no tiene sistema de cuentas, publicidad, análisis de comportamiento ni compras dentro de la aplicación. La configuración y el progreso del juego se almacenan localmente. No operamos un servidor de juego que reciba sus datos guardados."
+            "html": "<strong>En resumen:</strong> El juego principal y las partidas guardadas se quedan en tu dispositivo. Google Play Juegos proporciona las clasificaciones. Tú decides si compartes tus puntuaciones."
           }
         ]
       },
@@ -253,7 +253,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "No integramos redes publicitarias, proveedores de análisis de comportamiento, procesadores de pagos, servicios de inicio de sesión social ni un backend de juego operado por un desarrollador en la aplicación actual."
+            "html": "Google Play Juegos puede iniciar sesión con tu perfil existente y tratar tu ID de jugador, tus puntuaciones y posiciones y los datos técnicos necesarios para el servicio. La pantalla de inicio consulta las clasificaciones aunque Vigilia sin fin siga bloqueada. Si activas el uso compartido, se envían a Google las puntuaciones verificadas de Vigilia sin fin. Su visibilidad depende de tus ajustes de privacidad. Puedes dejar de compartir en el menú de clasificaciones y borrar los datos de este juego en los ajustes de Google Play Juegos. Las partidas guardadas y la clave de verificación permanecen en tu dispositivo."
           },
           {
             "type": "p",
@@ -357,8 +357,8 @@
     "heading": "Términos de servicio",
     "subtitle": "Estos términos rigen el uso de la aplicación Mistwick Vigil para Android y del sitio web del juego actual. Léelos antes de instalar, acceder o usar el juego.",
     "meta": [
-      "Versión del documento 1.1",
-      "A partir del 23 de noviembre de 2026",
+      "Versión del documento 1.2",
+      "Vigente desde el 7 de diciembre de 2026",
       "Se aplica a la aplicación de Android y a este sitio web."
     ],
     "tocTitle": "En esta página",
@@ -427,7 +427,8 @@
               "Utilice el juego o el sitio web para violar la ley, infringir los derechos de otra persona, distribuir código malicioso o interferir con el funcionamiento o la seguridad de un servicio o dispositivo.",
               "Copiar, redistribuir, vender, alquilar, sublicenciar, exhibir públicamente o explotar comercialmente contenido protegido del juego sin autorización, excepto cuando la ley aplicable lo permita expresamente.",
               "Elimina avisos de derechos, elude la protección técnica o tergiversa copias modificadas o no oficiales como el juego oficial.",
-              "Realizar ingeniería inversa o extraer códigos o activos del juego, excepto en la medida limitada en que dicha restricción esté prohibida por la ley aplicable."
+              "Realizar ingeniería inversa o extraer códigos o activos del juego, excepto en la medida limitada en que dicha restricción esté prohibida por la ley aplicable.",
+              "Falsificar puntuaciones, manipular partidas clasificatorias o sus datos guardados, o interferir con la verificación."
             ]
           }
         ]
@@ -454,7 +455,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "El juego principal está diseñado para funcionar sin conexión. Para abrir la política o los términos de privacidad alojados de forma remota se requiere una conexión a Internet. No garantizamos que las páginas remotas siempre estén disponibles o sean compatibles con todos los navegadores, WebView, redes o dispositivos."
+            "html": "Las clasificaciones y los documentos legales en línea requieren conexión. Si compartes tus puntuaciones, Google Play Juegos puede recibir tus resultados verificados de Vigilia sin fin. Las partidas que no superen las comprobaciones locales o se hayan jugado antes de su introducción pueden quedar fuera de la clasificación. Se aplican los términos y los ajustes de privacidad de Google."
           },
           {
             "type": "p",

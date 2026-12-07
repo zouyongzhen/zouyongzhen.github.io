@@ -164,8 +164,8 @@
     "heading": "Privacy policy",
     "subtitle": "This policy explains what the current Mistwick Vigil app stores on your device, how it selects the initial language, and what happens when you open this remotely hosted page.",
     "meta": [
-      "Document version 1.1",
-      "Effective November 23, 2026",
+      "Document version 1.2",
+      "Effective December 7, 2026",
       "Applies to the Android app and this website"
     ],
     "tocTitle": "On this page",
@@ -185,7 +185,7 @@
           },
           {
             "type": "callout",
-            "html": "<strong>In short:</strong> the app has no account system, advertising, behavioral analytics, or in-app purchases. Gameplay settings and progress are stored locally. We do not operate a gameplay server that receives your save data."
+            "html": "<strong>In short:</strong> Core play and saves stay on your device. Google Play Games provides leaderboards. You choose whether to share scores."
           }
         ]
       },
@@ -253,7 +253,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "We do not integrate advertising networks, behavioral analytics providers, payment processors, social login services, or a developer-operated gameplay backend in the current app."
+            "html": "Google Play Games may sign you in automatically using an existing Play Games profile and process your player ID, scores and ranks, and device and diagnostic information to operate the service. The home screen requests leaderboard data even before Endless Watch is unlocked. Turning on score sharing lets the app send your verified Endless Watch scores to Google. Visibility depends on your Play Games privacy settings. You can turn sharing off in the leaderboard menu and delete this game's Play Games data in Google Play Games settings. Save data and its verification key stay on your device."
           },
           {
             "type": "p",
@@ -357,8 +357,8 @@
     "heading": "Terms of service",
     "subtitle": "These terms govern your use of the current Mistwick Vigil Android app and game website. Please read them before installing, accessing, or using the game.",
     "meta": [
-      "Document version 1.1",
-      "Effective November 23, 2026",
+      "Document version 1.2",
+      "Effective December 7, 2026",
       "Applies to the Android app and this website"
     ],
     "tocTitle": "On this page",
@@ -427,7 +427,8 @@
               "Use the game or website to violate law, infringe another person's rights, distribute malicious code, or interfere with the operation or security of a service or device.",
               "Copy, redistribute, sell, rent, sublicense, publicly display, or commercially exploit protected game content without authorization, except where applicable law expressly permits it.",
               "Remove rights notices, bypass technical protection, or misrepresent modified or unofficial copies as the official game.",
-              "Reverse engineer or extract game code or assets except to the limited extent that such a restriction is prohibited by applicable law."
+              "Reverse engineer or extract game code or assets except to the limited extent that such a restriction is prohibited by applicable law.",
+              "Falsify leaderboard scores, tamper with ranked runs or save data, or interfere with leaderboard verification."
             ]
           }
         ]
@@ -454,7 +455,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Core gameplay is designed to work offline. Opening the remotely hosted privacy policy or terms requires an internet connection. We do not guarantee that remote pages will always be available or compatible with every browser, WebView, network, or device."
+            "html": "Viewing the online leaderboards and opening hosted legal pages require a network connection. If you enable sharing, verified Endless Watch results can be submitted to Google Play Games. Runs that fail local checks, as well as results earned before verification was available, may be excluded. Google Play Games is subject to Google's terms and privacy settings."
           },
           {
             "type": "p",
