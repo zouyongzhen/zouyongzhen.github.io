@@ -164,8 +164,8 @@
     "heading": "Política de privacidade",
     "subtitle": "Esta política explica o que o aplicativo Mistwick Vigil atual armazena em seu dispositivo, como ele seleciona o idioma inicial e o que acontece quando você abre esta página hospedada remotamente.",
     "meta": [
-      "Versão do documento 1.2",
-      "Em vigor a partir de 7 de dezembro de 2026",
+      "Versão do documento 1.4",
+      "Em vigor a partir de 9 de dezembro de 2026",
       "Aplica-se ao aplicativo Android e a este site"
     ],
     "tocTitle": "Nesta página",
@@ -185,7 +185,7 @@
           },
           {
             "type": "callout",
-            "html": "<strong>Resumindo:</strong> O jogo principal e as partidas salvas ficam no seu dispositivo. Os placares são do Google Play Games. Você escolhe se quer compartilhar pontuações."
+            "html": "<strong>Resumindo:</strong> O jogo principal e as partidas salvas ficam no seu dispositivo. As pontuações verificadas da Vigília sem fim são enviadas automaticamente ao Google Play Games por padrão. Você pode desativar o envio automático no menu Placares do jogo."
           }
         ]
       },
@@ -253,7 +253,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "O Google Play Games pode fazer login com seu perfil existente e tratar seu ID de jogador, suas pontuações e posições e informações técnicas para operar o serviço. A tela inicial consulta os placares mesmo com a Vigília sem fim bloqueada. Se você ativar o compartilhamento, os resultados verificados da Vigília sem fim serão enviados ao Google. A visibilidade depende das configurações de privacidade do Play Games. Você pode desativar o compartilhamento no menu dos placares e apagar os dados deste jogo nas configurações do Google Play Games. As partidas salvas e a chave de verificação ficam no dispositivo."
+            "html": "O Google Play Games pode fazer login com seu perfil existente e tratar seu ID de jogador, suas pontuações e posições e informações técnicas para operar o serviço. A tela inicial consulta os placares mesmo com a Vigília sem fim bloqueada. O envio automático de pontuações vem ativado por padrão. Com a opção ativada, conexão à internet e login no Google Play Games, o jogo envia automaticamente ao placar as pontuações das partidas da Vigília sem fim concluídas e verificadas. A pontuação corresponde ao nível mais alto alcançado na partida. A visibilidade depende das configurações de privacidade do Play Games. Você pode desativar o compartilhamento no menu dos placares e apagar os dados deste jogo nas configurações do Google Play Games. As partidas salvas e a chave de verificação ficam no dispositivo. Ao fazer login no Google Play Games, o jogo pode enviar a conquista de desbloquear a Vigília sem fim, inclusive se você já a desbloqueou em um progresso local anterior."
           },
           {
             "type": "p",
@@ -357,8 +357,8 @@
     "heading": "Termos de serviço",
     "subtitle": "Estes termos regem o uso do aplicativo e site do jogo Mistwick Vigil para Android atual. Leia-os antes de instalar, acessar ou usar o jogo.",
     "meta": [
-      "Versão do documento 1.2",
-      "Em vigor a partir de 7 de dezembro de 2026",
+      "Versão do documento 1.4",
+      "Em vigor a partir de 9 de dezembro de 2026",
       "Aplica-se ao aplicativo Android e a este site"
     ],
     "tocTitle": "Nesta página",
@@ -455,7 +455,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Os placares on-line e documentos legais remotos exigem conexão. Ao ativar o compartilhamento, resultados verificados da Vigília sem fim podem ser enviados ao Google Play Games. Partidas que falhem nas verificações locais ou sejam anteriores à sua introdução podem ficar fora do placar. Aplicam-se os termos e as configurações de privacidade do Google."
+            "html": "Os placares on-line e documentos legais remotos exigem conexão. O envio automático de pontuações vem ativado por padrão. Com a opção ativada, conexão à internet e login no Google Play Games, o jogo envia automaticamente ao placar as pontuações das partidas da Vigília sem fim concluídas e verificadas. A pontuação corresponde ao nível mais alto alcançado na partida. Você pode desativar o envio automático no menu Placares do jogo. Partidas que falhem nas verificações locais ou sejam anteriores à sua introdução podem ficar fora do placar. Aplicam-se os termos e as configurações de privacidade do Google. Ao fazer login no Google Play Games, o jogo pode enviar a conquista de desbloquear a Vigília sem fim, inclusive se você já a desbloqueou em um progresso local anterior."
           },
           {
             "type": "p",

@@ -164,8 +164,8 @@
     "heading": "Kebijakan privasi",
     "subtitle": "Kebijakan ini menjelaskan apa yang disimpan aplikasi Mistwick Vigil saat ini di perangkatmu, cara aplikasi memilih bahasa awal, dan apa yang terjadi saat kamu membuka halaman yang dihosting secara daring ini.",
     "meta": [
-      "Versi dokumen 1.2",
-      "Berlaku mulai 7 Desember 2026",
+      "Versi dokumen 1.4",
+      "Berlaku mulai 9 Desember 2026",
       "Berlaku untuk aplikasi Android dan situs web ini"
     ],
     "tocTitle": "Di halaman ini",
@@ -185,7 +185,7 @@
           },
           {
             "type": "callout",
-            "html": "<strong>Singkatnya:</strong> Permainan utama dan simpanan tetap berada di perangkat. Google Play Games menyediakan papan peringkat. Anda dapat memilih untuk membagikan skor."
+            "html": "<strong>Singkatnya:</strong> Permainan utama dan simpanan tetap berada di perangkat. Secara default, skor Ronda Tanpa Akhir yang telah diverifikasi dikirim otomatis ke Google Play Games. Anda dapat menonaktifkan pengiriman otomatis dari menu Papan peringkat di dalam game."
           }
         ]
       },
@@ -253,7 +253,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Google Play Games dapat login dengan profil yang ada dan memproses ID pemain, skor, peringkat, dan data teknis untuk mengoperasikan layanan. Layar utama memuat papan peringkat meskipun Ronda Tanpa Akhir terkunci. Jika berbagi diaktifkan, skor Ronda Tanpa Akhir yang terverifikasi dikirim ke Google. Visibilitas mengikuti setelan privasi Play Games. Anda dapat menonaktifkan berbagi melalui menu papan peringkat dan menghapus data game ini melalui setelan Google Play Games. Simpanan dan kunci verifikasi tetap berada di perangkat."
+            "html": "Google Play Games dapat login dengan profil yang ada dan memproses ID pemain, skor, peringkat, dan data teknis untuk mengoperasikan layanan. Layar utama memuat papan peringkat meskipun Ronda Tanpa Akhir terkunci. Pengiriman skor otomatis aktif secara default. Jika opsi ini aktif, Anda terhubung ke internet, dan sudah login ke Google Play Games, game akan otomatis mengirimkan skor sesi Ronda Tanpa Akhir yang selesai dan lolos verifikasi ke papan peringkat. Skor adalah level tertinggi yang dicapai dalam sesi tersebut. Visibilitas mengikuti setelan privasi Play Games. Anda dapat menonaktifkan berbagi melalui menu papan peringkat dan menghapus data game ini melalui setelan Google Play Games. Simpanan dan kunci verifikasi tetap berada di perangkat. Saat Anda login ke Google Play Games, game dapat mengirim pencapaian membuka Ronda Tanpa Akhir, termasuk jika mode itu sudah dibuka di simpanan lokal sebelumnya."
           },
           {
             "type": "p",
@@ -357,8 +357,8 @@
     "heading": "Ketentuan layanan",
     "subtitle": "Ketentuan ini mengatur penggunaan aplikasi Android dan situs web game Mistwick Vigil saat ini olehmu. Harap baca sebelum memasang, mengakses, atau menggunakan game.",
     "meta": [
-      "Versi dokumen 1.2",
-      "Berlaku mulai 7 Desember 2026",
+      "Versi dokumen 1.4",
+      "Berlaku mulai 9 Desember 2026",
       "Berlaku untuk aplikasi Android dan situs web ini"
     ],
     "tocTitle": "Di halaman ini",
@@ -455,7 +455,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Papan peringkat online dan dokumen hukum jarak jauh memerlukan koneksi. Jika berbagi diaktifkan, hasil Ronda Tanpa Akhir yang terverifikasi dapat dikirim ke Google Play Games. Hasil yang gagal dalam pemeriksaan di perangkat atau diperoleh sebelum pemeriksaan tersedia dapat dikecualikan. Ketentuan dan setelan privasi Google berlaku."
+            "html": "Papan peringkat online dan dokumen hukum jarak jauh memerlukan koneksi. Pengiriman skor otomatis aktif secara default. Jika opsi ini aktif, Anda terhubung ke internet, dan sudah login ke Google Play Games, game akan otomatis mengirimkan skor sesi Ronda Tanpa Akhir yang selesai dan lolos verifikasi ke papan peringkat. Skor adalah level tertinggi yang dicapai dalam sesi tersebut. Anda dapat menonaktifkan pengiriman otomatis dari menu Papan peringkat di dalam game. Hasil yang gagal dalam pemeriksaan di perangkat atau diperoleh sebelum pemeriksaan tersedia dapat dikecualikan. Ketentuan dan setelan privasi Google berlaku. Saat Anda login ke Google Play Games, game dapat mengirim pencapaian membuka Ronda Tanpa Akhir, termasuk jika mode itu sudah dibuka di simpanan lokal sebelumnya."
           },
           {
             "type": "p",

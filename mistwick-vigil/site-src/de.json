@@ -164,8 +164,8 @@
     "heading": "Datenschutzerklärung",
     "subtitle": "Diese Erklärung erläutert, welche Daten die aktuelle App Mistwick Vigil auf deinem Gerät speichert, wie sie die anfängliche Sprache auswählt und was geschieht, wenn du diese extern gehostete Seite öffnest.",
     "meta": [
-      "Dokumentversion 1.2",
-      "Gültig ab 7. Dezember 2026",
+      "Dokumentversion 1.4",
+      "Gültig ab 9. Dezember 2026",
       "Gilt für die Android-App und diese Website"
     ],
     "tocTitle": "Auf dieser Seite",
@@ -185,7 +185,7 @@
           },
           {
             "type": "callout",
-            "html": "<strong>Kurz gesagt:</strong> Das Hauptspiel und Spielstände bleiben auf dem Gerät. Google Play Spiele stellt die Bestenlisten bereit. Du entscheidest, ob du Punkte teilst."
+            "html": "<strong>Kurz gesagt:</strong> Das Hauptspiel und Spielstände bleiben auf dem Gerät. Geprüfte Ergebnisse der Endloswache werden standardmäßig automatisch an Google Play Spiele gesendet. Du kannst das automatische Senden im Bestenlistenmenü des Spiels deaktivieren."
           }
         ]
       },
@@ -253,7 +253,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Google Play Spiele kann dich mit deinem bestehenden Profil anmelden und zur Bereitstellung des Dienstes deine Spieler-ID, Punktzahlen und Platzierungen sowie technische Daten verarbeiten. Das Hauptmenü ruft Bestenlisten ab, auch wenn die Endloswache gesperrt ist. Wenn du Punkte teilst, gehen geprüfte Ergebnisse der Endloswache an Google. Die Sichtbarkeit hängt von deinen Datenschutzeinstellungen ab. Du kannst das Teilen im Bestenlistenmenü deaktivieren und Spieldaten dieses Spiels in den Einstellungen von Google Play Spiele löschen. Spielstände und der Prüfschlüssel bleiben auf dem Gerät."
+            "html": "Google Play Spiele kann dich mit deinem bestehenden Profil anmelden und zur Bereitstellung des Dienstes deine Spieler-ID, Punktzahlen und Platzierungen sowie technische Daten verarbeiten. Das Hauptmenü ruft Bestenlisten ab, auch wenn die Endloswache gesperrt ist. Das automatische Senden von Ergebnissen ist standardmäßig aktiviert. Wenn die Option aktiv ist und du online und bei Google Play Spiele angemeldet bist, sendet das Spiel geprüfte Ergebnisse abgeschlossener Endloswache-Partien automatisch an die Bestenliste. Als Ergebnis zählt die höchste in der Partie erreichte Stufe. Die Sichtbarkeit hängt von deinen Datenschutzeinstellungen ab. Du kannst das Teilen im Bestenlistenmenü deaktivieren und Spieldaten dieses Spiels in den Einstellungen von Google Play Spiele löschen. Spielstände und der Prüfschlüssel bleiben auf dem Gerät. Wenn du bei Google Play Spiele angemeldet bist, kann das Spiel die freigeschaltete Endloswache als Erfolg melden, auch wenn sie bereits in einem lokalen Spielstand freigeschaltet wurde."
           },
           {
             "type": "p",
@@ -357,8 +357,8 @@
     "heading": "Nutzungsbedingungen",
     "subtitle": "Diese Bedingungen regeln deine Nutzung der aktuellen Android-App und Spielwebsite von Mistwick Vigil. Bitte lies sie, bevor du das Spiel installierst, darauf zugreifst oder es nutzt.",
     "meta": [
-      "Dokumentversion 1.2",
-      "Gültig ab 7. Dezember 2026",
+      "Dokumentversion 1.4",
+      "Gültig ab 9. Dezember 2026",
       "Gilt für die Android-App und diese Website"
     ],
     "tocTitle": "Auf dieser Seite",
@@ -455,7 +455,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Online-Bestenlisten und die im Internet bereitgestellten Rechtstexte benötigen eine Verbindung. Beim Teilen können geprüfte Ergebnisse der Endloswache an Google Play Spiele gesendet werden. Läufe, die lokale Prüfungen nicht bestehen oder vor deren Einführung stattfanden, können ausgeschlossen werden. Die Bedingungen und Datenschutzeinstellungen von Google gelten."
+            "html": "Online-Bestenlisten und die im Internet bereitgestellten Rechtstexte benötigen eine Verbindung. Das automatische Senden von Ergebnissen ist standardmäßig aktiviert. Wenn die Option aktiv ist und du online und bei Google Play Spiele angemeldet bist, sendet das Spiel geprüfte Ergebnisse abgeschlossener Endloswache-Partien automatisch an die Bestenliste. Als Ergebnis zählt die höchste in der Partie erreichte Stufe. Du kannst das automatische Senden im Bestenlistenmenü des Spiels deaktivieren. Läufe, die lokale Prüfungen nicht bestehen oder vor deren Einführung stattfanden, können ausgeschlossen werden. Die Bedingungen und Datenschutzeinstellungen von Google gelten. Wenn du bei Google Play Spiele angemeldet bist, kann das Spiel die freigeschaltete Endloswache als Erfolg melden, auch wenn sie bereits in einem lokalen Spielstand freigeschaltet wurde."
           },
           {
             "type": "p",
