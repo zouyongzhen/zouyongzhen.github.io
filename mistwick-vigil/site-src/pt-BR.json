@@ -93,11 +93,11 @@
         },
         {
           "title": "Faça concessões na horda",
-          "text": "Colete experiência e equipamentos e escolha bênçãos que gradualmente moldam uma construção em torno de sua arma e situação."
+          "text": "Colete experiência, poções, escudos e ímãs. Escolha uma bênção ao subir de nível."
         },
         {
           "title": "Romper a batalha da guarda",
-          "text": "Derrote todos os guardas na arena para quebrar o bloqueio do palco. Termine a batalha final para completar a rota."
+          "text": "Você pode subir de nível durante as batalhas contra guardiões. Derrote todos para concluir a rota."
         }
       ]
     },
@@ -137,11 +137,11 @@
         },
         {
           "label": "Salvamentos locais",
-          "html": "<p>As configurações, os desbloqueios e o progresso permanecem no seu dispositivo. Limpar o armazenamento do aplicativo ou desinstalar o aplicativo os remove; eles não estão sincronizados com a nuvem.</p>"
+          "html": "<p>As configurações e a partida ficam no dispositivo. O Google Play Games pode sincronizar pontuações e conquistas, mas não restaurar partidas. Limpar os dados do app ou desinstalá-lo exclui os dados salvos localmente.</p>"
         },
         {
           "label": "Uso de rede",
-          "html": "<p>A jogabilidade principal funciona offline. A abertura da política de privacidade ou dos termos hospedados remotamente requer uma conexão com a Internet.</p>"
+          "html": "<p>É possível jogar offline. Ver os placares e abrir os documentos legais exige internet. Para enviar pontuações e sincronizar conquistas é preciso estar online e usar a conta correspondente do Google Play Games.</p>"
         },
         {
           "label": "Jurídico e privacidade",
@@ -164,8 +164,8 @@
     "heading": "Política de privacidade",
     "subtitle": "Esta política explica o que o aplicativo Mistwick Vigil atual armazena em seu dispositivo, como ele seleciona o idioma inicial e o que acontece quando você abre esta página hospedada remotamente.",
     "meta": [
-      "Versão do documento 1.4",
-      "Em vigor a partir de 9 de dezembro de 2026",
+      "Versão do documento 1.5",
+      "Em vigor a partir de 15 de dezembro de 2026",
       "Aplica-se ao aplicativo Android e a este site"
     ],
     "tocTitle": "Nesta página",
@@ -185,7 +185,7 @@
           },
           {
             "type": "callout",
-            "html": "<strong>Resumindo:</strong> O jogo principal e as partidas salvas ficam no seu dispositivo. As pontuações verificadas da Vigília sem fim são enviadas automaticamente ao Google Play Games por padrão. Você pode desativar o envio automático no menu Placares do jogo."
+            "html": "<strong>Resumindo:</strong> O jogo principal e as partidas salvas ficam no seu dispositivo. As pontuações verificadas da Vigília sem fim são enviadas automaticamente ao Google Play Games por padrão. A partir do nível 2, isso também ocorre ao salvar e voltar ao início, colocar o app em segundo plano ou sair dele. Você pode desativar o envio automático no menu Placares do jogo."
           }
         ]
       },
@@ -209,6 +209,10 @@
           {
             "type": "p",
             "html": "Essas informações são usadas apenas para fornecer e restaurar a funcionalidade do aplicativo local. Não é um perfil de conta remota. O jogo atual não pede que você forneça seu nome, localização precisa, contatos, fotos ou detalhes de pagamento."
+          },
+          {
+            "type": "p",
+            "html": "O dispositivo guarda o ID do jogador e os envios pendentes. Em caso de falha temporária, há novas tentativas após 5 segundos, 30 segundos e 2 minutos. Os envios podem ser retomados ao recuperar a conexão ou reabrir o jogo."
           }
         ]
       },
@@ -253,7 +257,15 @@
         "blocks": [
           {
             "type": "p",
-            "html": "O Google Play Games pode fazer login com seu perfil existente e tratar seu ID de jogador, suas pontuações e posições e informações técnicas para operar o serviço. A tela inicial consulta os placares mesmo com a Vigília sem fim bloqueada. O envio automático de pontuações vem ativado por padrão. Com a opção ativada, conexão à internet e login no Google Play Games, o jogo envia automaticamente ao placar as pontuações das partidas da Vigília sem fim concluídas e verificadas. A pontuação corresponde ao nível mais alto alcançado na partida. A visibilidade depende das configurações de privacidade do Play Games. Você pode desativar o compartilhamento no menu dos placares e apagar os dados deste jogo nas configurações do Google Play Games. As partidas salvas e a chave de verificação ficam no dispositivo. Ao fazer login no Google Play Games, o jogo pode enviar a conquista de desbloquear a Vigília sem fim, inclusive se você já a desbloqueou em um progresso local anterior."
+            "html": "O Google Play Games pode fazer login com seu perfil existente e tratar seu ID de jogador, suas pontuações e posições e informações técnicas para operar o serviço. A tela inicial consulta os placares mesmo com a Vigília sem fim bloqueada. O envio automático de pontuações vem ativado por padrão."
+          },
+          {
+            "type": "p",
+            "html": "Com o envio automático ativado, as pontuações verificadas da Vigília sem fim são enviadas em segundo plano ao Google Play Games ao fim da partida. A partir do nível 2, isso também ocorre ao salvar e voltar ao início, colocar o app em segundo plano ou sair dele. A pontuação corresponde ao nível mais alto alcançado na partida. A visibilidade depende das configurações de privacidade do Play Games. Você pode desativar o compartilhamento no menu dos placares e apagar os dados deste jogo nas configurações do Google Play Games. As partidas salvas e a chave de verificação ficam no dispositivo. Ao fazer login no Google Play Games, o jogo pode enviar a conquista de desbloquear a Vigília sem fim, inclusive se você já a desbloqueou em um progresso local anterior."
+          },
+          {
+            "type": "p",
+            "html": "O dispositivo guarda pontuações e conquistas pendentes. O envio é repetido automaticamente com a última conta confirmada ou, se não houver nenhuma, com a primeira que for confirmada. Desativar o envio apaga as pontuações não enviadas. Solicitações já enviadas não podem ser canceladas. As conquistas são sincronizadas à parte."
           },
           {
             "type": "p",
@@ -357,8 +369,8 @@
     "heading": "Termos de serviço",
     "subtitle": "Estes termos regem o uso do aplicativo e site do jogo Mistwick Vigil para Android atual. Leia-os antes de instalar, acessar ou usar o jogo.",
     "meta": [
-      "Versão do documento 1.4",
-      "Em vigor a partir de 9 de dezembro de 2026",
+      "Versão do documento 1.5",
+      "Em vigor a partir de 15 de dezembro de 2026",
       "Aplica-se ao aplicativo Android e a este site"
     ],
     "tocTitle": "Nesta página",
@@ -440,7 +452,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Configurações, desbloqueios, melhores resultados e outros progressos suportados são armazenados localmente no dispositivo atual. Eles não são sincronizados automaticamente com uma conta ou serviço em nuvem, e o desenvolvedor não pode restaurá-los a partir de um servidor de jogo."
+            "html": "As configurações e a partida ficam no dispositivo. O Google Play Games pode sincronizar pontuações e conquistas, mas não restaurar partidas. Limpar os dados do app ou desinstalá-lo exclui os dados salvos localmente."
           },
           {
             "type": "p",
@@ -455,7 +467,15 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Os placares on-line e documentos legais remotos exigem conexão. O envio automático de pontuações vem ativado por padrão. Com a opção ativada, conexão à internet e login no Google Play Games, o jogo envia automaticamente ao placar as pontuações das partidas da Vigília sem fim concluídas e verificadas. A pontuação corresponde ao nível mais alto alcançado na partida. Você pode desativar o envio automático no menu Placares do jogo. Partidas que falhem nas verificações locais ou sejam anteriores à sua introdução podem ficar fora do placar. Aplicam-se os termos e as configurações de privacidade do Google. Ao fazer login no Google Play Games, o jogo pode enviar a conquista de desbloquear a Vigília sem fim, inclusive se você já a desbloqueou em um progresso local anterior."
+            "html": "Os placares on-line e documentos legais remotos exigem conexão. O envio automático de pontuações vem ativado por padrão."
+          },
+          {
+            "type": "p",
+            "html": "Com o envio automático ativado, as pontuações verificadas da Vigília sem fim são enviadas em segundo plano ao Google Play Games ao fim da partida. A partir do nível 2, isso também ocorre ao salvar e voltar ao início, colocar o app em segundo plano ou sair dele. A pontuação corresponde ao nível mais alto alcançado na partida. Você pode desativar o envio automático no menu Placares do jogo. Partidas que falhem nas verificações locais ou sejam anteriores à sua introdução podem ficar fora do placar. Aplicam-se os termos e as configurações de privacidade do Google. Ao fazer login no Google Play Games, o jogo pode enviar a conquista de desbloquear a Vigília sem fim, inclusive se você já a desbloqueou em um progresso local anterior."
+          },
+          {
+            "type": "p",
+            "html": "O dispositivo guarda pontuações e conquistas pendentes. O envio é repetido automaticamente com a última conta confirmada ou, se não houver nenhuma, com a primeira que for confirmada. Desativar o envio apaga as pontuações não enviadas. Solicitações já enviadas não podem ser canceladas. As conquistas são sincronizadas à parte."
           },
           {
             "type": "p",

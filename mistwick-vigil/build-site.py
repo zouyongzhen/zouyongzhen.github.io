@@ -472,7 +472,7 @@ def build_sitemap(locales: dict[str, dict]) -> str:
         for locale in locales.values():
             entries.append(
                 f'  <url>\n    <loc>{page_url(locale, kind)}</loc>{alternate_links}\n'
-                '    <lastmod>2026-11-23</lastmod>\n  </url>'
+                '    <lastmod>2026-12-15</lastmod>\n  </url>'
             )
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(entries) + "\n</urlset>\n"
 

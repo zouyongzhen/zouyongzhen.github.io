@@ -93,11 +93,11 @@
         },
         {
           "title": "Triff Abwägungen in der Horde",
-          "text": "Sammle Erfahrung und Ausrüstung und wähle Segen, die nach und nach einen Build rund um deine Waffe und deine Situation formen."
+          "text": "Sammle Erfahrung, Tränke, Schilde und Magnete. Wähle bei jedem Stufenaufstieg einen Segen."
         },
         {
           "title": "Schaffe den Durchbruch im Wachpostenkampf",
-          "text": "Besiege alle Wachposten in der Arena, um die Etappensperre zu brechen. Gewinne den letzten Kampf, um die Route abzuschließen."
+          "text": "Du kannst auch im Kampf gegen Wächter aufsteigen. Besiege alle Wächter, um die Route abzuschließen."
         }
       ]
     },
@@ -137,11 +137,11 @@
         },
         {
           "label": "Lokale Spielstände",
-          "html": "<p>Einstellungen, Freischaltungen und Fortschritt bleiben auf deinem Gerät. Wenn du den App-Speicher löschst oder die App deinstallierst, werden sie entfernt; sie werden nicht mit der Cloud synchronisiert.</p>"
+          "html": "<p>Einstellungen und Spielstände bleiben auf dem Gerät. Google Play Spiele kann Ergebnisse und Erfolge synchronisieren, aber keine Spielstände wiederherstellen. Das Löschen der App-Daten oder die Deinstallation entfernt lokale Spielstände.</p>"
         },
         {
           "label": "Netzwerknutzung",
-          "html": "<p>Das Kernspiel funktioniert offline. Um die extern gehostete Datenschutzerklärung oder die Nutzungsbedingungen zu öffnen, ist eine Internetverbindung erforderlich.</p>"
+          "html": "<p>Du kannst offline spielen. Bestenlisten und Rechtstexte erfordern Internetzugang. Für die Übermittlung von Ergebnissen und Erfolgen musst du online und im zugehörigen Konto bei Google Play Spiele angemeldet sein.</p>"
         },
         {
           "label": "Rechtliches und Datenschutz",
@@ -164,8 +164,8 @@
     "heading": "Datenschutzerklärung",
     "subtitle": "Diese Erklärung erläutert, welche Daten die aktuelle App Mistwick Vigil auf deinem Gerät speichert, wie sie die anfängliche Sprache auswählt und was geschieht, wenn du diese extern gehostete Seite öffnest.",
     "meta": [
-      "Dokumentversion 1.4",
-      "Gültig ab 9. Dezember 2026",
+      "Dokumentversion 1.5",
+      "Gültig ab 15. Dezember 2026",
       "Gilt für die Android-App und diese Website"
     ],
     "tocTitle": "Auf dieser Seite",
@@ -185,7 +185,7 @@
           },
           {
             "type": "callout",
-            "html": "<strong>Kurz gesagt:</strong> Das Hauptspiel und Spielstände bleiben auf dem Gerät. Geprüfte Ergebnisse der Endloswache werden standardmäßig automatisch an Google Play Spiele gesendet. Du kannst das automatische Senden im Bestenlistenmenü des Spiels deaktivieren."
+            "html": "<strong>Kurz gesagt:</strong> Das Hauptspiel und Spielstände bleiben auf dem Gerät. Geprüfte Ergebnisse der Endloswache werden standardmäßig automatisch an Google Play Spiele gesendet. Ab Stufe 2 gilt das auch beim Speichern und Zurückkehren zum Hauptmenü, beim Wechsel in den Hintergrund oder beim Beenden der App. Du kannst das automatische Senden im Bestenlistenmenü des Spiels deaktivieren."
           }
         ]
       },
@@ -209,6 +209,10 @@
           {
             "type": "p",
             "html": "Diese Informationen werden ausschließlich dazu verwendet, lokale App-Funktionen bereitzustellen und wiederherzustellen. Sie bilden kein Profil für ein Online-Konto. Das aktuelle Spiel fordert dich nicht auf, deinen Namen, deinen genauen Standort, Kontakte, Fotos oder Zahlungsdaten anzugeben."
+          },
+          {
+            "type": "p",
+            "html": "Die Spieler-ID und ausstehende Übermittlungen werden auf dem Gerät gespeichert. Bei vorübergehenden Fehlern versucht es das Spiel nach 5 Sekunden, 30 Sekunden und 2 Minuten erneut. Weitere Versuche sind bei erneuter Verbindung oder beim nächsten Spielstart möglich."
           }
         ]
       },
@@ -253,7 +257,15 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Google Play Spiele kann dich mit deinem bestehenden Profil anmelden und zur Bereitstellung des Dienstes deine Spieler-ID, Punktzahlen und Platzierungen sowie technische Daten verarbeiten. Das Hauptmenü ruft Bestenlisten ab, auch wenn die Endloswache gesperrt ist. Das automatische Senden von Ergebnissen ist standardmäßig aktiviert. Wenn die Option aktiv ist und du online und bei Google Play Spiele angemeldet bist, sendet das Spiel geprüfte Ergebnisse abgeschlossener Endloswache-Partien automatisch an die Bestenliste. Als Ergebnis zählt die höchste in der Partie erreichte Stufe. Die Sichtbarkeit hängt von deinen Datenschutzeinstellungen ab. Du kannst das Teilen im Bestenlistenmenü deaktivieren und Spieldaten dieses Spiels in den Einstellungen von Google Play Spiele löschen. Spielstände und der Prüfschlüssel bleiben auf dem Gerät. Wenn du bei Google Play Spiele angemeldet bist, kann das Spiel die freigeschaltete Endloswache als Erfolg melden, auch wenn sie bereits in einem lokalen Spielstand freigeschaltet wurde."
+            "html": "Google Play Spiele kann dich mit deinem bestehenden Profil anmelden und zur Bereitstellung des Dienstes deine Spieler-ID, Punktzahlen und Platzierungen sowie technische Daten verarbeiten. Das Hauptmenü ruft Bestenlisten ab, auch wenn die Endloswache gesperrt ist. Das automatische Senden von Ergebnissen ist standardmäßig aktiviert."
+          },
+          {
+            "type": "p",
+            "html": "Ist die automatische Übermittlung aktiv, gehen geprüfte Ergebnisse der Endloswache bei Spielende im Hintergrund an Google Play Spiele. Ab Stufe 2 gilt das auch beim Speichern und Zurückkehren zum Hauptmenü, beim Wechsel in den Hintergrund oder beim Beenden der App. Als Ergebnis zählt die höchste in der Partie erreichte Stufe. Die Sichtbarkeit hängt von deinen Datenschutzeinstellungen ab. Du kannst das Teilen im Bestenlistenmenü deaktivieren und Spieldaten dieses Spiels in den Einstellungen von Google Play Spiele löschen. Spielstände und der Prüfschlüssel bleiben auf dem Gerät. Wenn du bei Google Play Spiele angemeldet bist, kann das Spiel die freigeschaltete Endloswache als Erfolg melden, auch wenn sie bereits in einem lokalen Spielstand freigeschaltet wurde."
+          },
+          {
+            "type": "p",
+            "html": "Ausstehende Ergebnisse und Erfolge bleiben auf dem Gerät. Neue Sendeversuche erfolgen automatisch mit dem zuletzt bestätigten Konto oder, falls keines bekannt ist, mit dem ersten bestätigten Konto. Beim Abschalten werden ungesendete Ergebnisse gelöscht. Bereits gesendete Anfragen lassen sich nicht zurücknehmen. Erfolge werden separat synchronisiert."
           },
           {
             "type": "p",
@@ -357,8 +369,8 @@
     "heading": "Nutzungsbedingungen",
     "subtitle": "Diese Bedingungen regeln deine Nutzung der aktuellen Android-App und Spielwebsite von Mistwick Vigil. Bitte lies sie, bevor du das Spiel installierst, darauf zugreifst oder es nutzt.",
     "meta": [
-      "Dokumentversion 1.4",
-      "Gültig ab 9. Dezember 2026",
+      "Dokumentversion 1.5",
+      "Gültig ab 15. Dezember 2026",
       "Gilt für die Android-App und diese Website"
     ],
     "tocTitle": "Auf dieser Seite",
@@ -440,7 +452,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Einstellungen, Freischaltungen, Bestleistungen und sonstiger unterstützter Fortschritt werden lokal auf dem aktuellen Gerät gespeichert. Sie werden nicht automatisch mit einem Konto oder Cloud-Dienst synchronisiert, und der Entwickler kann sie nicht von einem Spielserver wiederherstellen."
+            "html": "Einstellungen und Spielstände bleiben auf dem Gerät. Google Play Spiele kann Ergebnisse und Erfolge synchronisieren, aber keine Spielstände wiederherstellen. Das Löschen der App-Daten oder die Deinstallation entfernt lokale Spielstände."
           },
           {
             "type": "p",
@@ -455,7 +467,15 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Online-Bestenlisten und die im Internet bereitgestellten Rechtstexte benötigen eine Verbindung. Das automatische Senden von Ergebnissen ist standardmäßig aktiviert. Wenn die Option aktiv ist und du online und bei Google Play Spiele angemeldet bist, sendet das Spiel geprüfte Ergebnisse abgeschlossener Endloswache-Partien automatisch an die Bestenliste. Als Ergebnis zählt die höchste in der Partie erreichte Stufe. Du kannst das automatische Senden im Bestenlistenmenü des Spiels deaktivieren. Läufe, die lokale Prüfungen nicht bestehen oder vor deren Einführung stattfanden, können ausgeschlossen werden. Die Bedingungen und Datenschutzeinstellungen von Google gelten. Wenn du bei Google Play Spiele angemeldet bist, kann das Spiel die freigeschaltete Endloswache als Erfolg melden, auch wenn sie bereits in einem lokalen Spielstand freigeschaltet wurde."
+            "html": "Online-Bestenlisten und die im Internet bereitgestellten Rechtstexte benötigen eine Verbindung. Das automatische Senden von Ergebnissen ist standardmäßig aktiviert."
+          },
+          {
+            "type": "p",
+            "html": "Ist die automatische Übermittlung aktiv, gehen geprüfte Ergebnisse der Endloswache bei Spielende im Hintergrund an Google Play Spiele. Ab Stufe 2 gilt das auch beim Speichern und Zurückkehren zum Hauptmenü, beim Wechsel in den Hintergrund oder beim Beenden der App. Als Ergebnis zählt die höchste in der Partie erreichte Stufe. Du kannst das automatische Senden im Bestenlistenmenü des Spiels deaktivieren. Läufe, die lokale Prüfungen nicht bestehen oder vor deren Einführung stattfanden, können ausgeschlossen werden. Die Bedingungen und Datenschutzeinstellungen von Google gelten. Wenn du bei Google Play Spiele angemeldet bist, kann das Spiel die freigeschaltete Endloswache als Erfolg melden, auch wenn sie bereits in einem lokalen Spielstand freigeschaltet wurde."
+          },
+          {
+            "type": "p",
+            "html": "Ausstehende Ergebnisse und Erfolge bleiben auf dem Gerät. Neue Sendeversuche erfolgen automatisch mit dem zuletzt bestätigten Konto oder, falls keines bekannt ist, mit dem ersten bestätigten Konto. Beim Abschalten werden ungesendete Ergebnisse gelöscht. Bereits gesendete Anfragen lassen sich nicht zurücknehmen. Erfolge werden separat synchronisiert."
           },
           {
             "type": "p",

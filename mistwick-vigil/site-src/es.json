@@ -93,11 +93,11 @@
         },
         {
           "title": "Hacer concesiones en la horda",
-          "text": "Reúne experiencia y equipo, luego elige bendiciones que gradualmente moldeen una construcción en torno a tu arma y situación."
+          "text": "Recoge experiencia, pociones, escudos e imanes. Elige una bendición al subir de nivel."
         },
         {
           "title": "Rompe la batalla de guardias",
-          "text": "Derrota a todos los guardias de la arena para romper el bloqueo del escenario. Completa la batalla final para completar la ruta."
+          "text": "Puedes subir de nivel durante los combates con guardianes. Derrótalos a todos para completar la ruta."
         }
       ]
     },
@@ -137,11 +137,11 @@
         },
         {
           "label": "guardados locales",
-          "html": "<p>Las configuraciones, los desbloqueos y el progreso permanecen en tu dispositivo. Borrar el almacenamiento de la aplicación o desinstalarla los elimina; no están sincronizados con la nube.</p>"
+          "html": "<p>Los ajustes y la partida se guardan en el dispositivo. Google Play Juegos puede sincronizar puntuaciones y logros, pero no restaurar la partida. Borrar los datos de la aplicación o desinstalarla elimina las partidas guardadas.</p>"
         },
         {
           "label": "Uso de la red",
-          "html": "<p>El juego principal funciona sin conexión. Para abrir la política o los términos de privacidad alojados de forma remota se requiere una conexión a Internet.</p>"
+          "html": "<p>Puedes jugar sin conexión. Para consultar las clasificaciones o los documentos legales necesitas internet. Para enviar puntuaciones y sincronizar logros debes estar en línea e iniciar sesión en la cuenta de Google Play Juegos correspondiente.</p>"
         },
         {
           "label": "Legal y privacidad",
@@ -164,8 +164,8 @@
     "heading": "Política de privacidad",
     "subtitle": "Esta política explica qué almacena la aplicación Mistwick Vigil actual en su dispositivo, cómo selecciona el idioma inicial y qué sucede cuando abre esta página alojada de forma remota.",
     "meta": [
-      "Versión del documento 1.4",
-      "Vigente desde el 9 de diciembre de 2026",
+      "Versión del documento 1.5",
+      "Vigente desde el 15 de diciembre de 2026",
       "Se aplica a la aplicación de Android y a este sitio web."
     ],
     "tocTitle": "En esta página",
@@ -185,7 +185,7 @@
           },
           {
             "type": "callout",
-            "html": "<strong>En resumen:</strong> El juego principal y las partidas guardadas se quedan en tu dispositivo. Las puntuaciones verificadas de Vigilia sin fin se envían automáticamente a Google Play Juegos por defecto. Puedes desactivar el envío automático en el menú Clasificaciones del juego."
+            "html": "<strong>En resumen:</strong> El juego principal y las partidas guardadas se quedan en tu dispositivo. Las puntuaciones verificadas de Vigilia sin fin se envían automáticamente a Google Play Juegos por defecto. Desde el nivel 2, también se envían al guardar y volver al inicio, dejar la aplicación en segundo plano o cerrarla. Puedes desactivar el envío automático en el menú Clasificaciones del juego."
           }
         ]
       },
@@ -209,6 +209,10 @@
           {
             "type": "p",
             "html": "Esta información se utiliza únicamente para proporcionar y restaurar la funcionalidad de la aplicación local. No es un perfil de cuenta remota. El juego actual no te pide que proporciones tu nombre, ubicación precisa, contactos, fotos o detalles de pago."
+          },
+          {
+            "type": "p",
+            "html": "El dispositivo guarda el ID del jugador y los envíos pendientes. Ante un fallo temporal se reintenta tras 5 segundos, 30 segundos y 2 minutos. Los envíos pendientes pueden reanudarse al recuperar la conexión o volver a abrir el juego."
           }
         ]
       },
@@ -253,7 +257,15 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Google Play Juegos puede iniciar sesión con tu perfil existente y tratar tu ID de jugador, tus puntuaciones y posiciones y los datos técnicos necesarios para el servicio. La pantalla de inicio consulta las clasificaciones aunque Vigilia sin fin siga bloqueada. El envío automático de puntuaciones está activado por defecto. Si esta opción está activada, hay conexión a Internet y has iniciado sesión en Google Play Juegos, el juego envía automáticamente a la clasificación las puntuaciones de las partidas de Vigilia sin fin completadas y verificadas. La puntuación es el nivel más alto alcanzado en esa partida. Su visibilidad depende de tus ajustes de privacidad. Puedes dejar de compartir en el menú de clasificaciones y borrar los datos de este juego en los ajustes de Google Play Juegos. Las partidas guardadas y la clave de verificación permanecen en tu dispositivo. Al iniciar sesión en Google Play Juegos, el juego puede enviar el logro de desbloquear Vigilia sin fin, incluso si lo conseguiste en una partida local anterior."
+            "html": "Google Play Juegos puede iniciar sesión con tu perfil existente y tratar tu ID de jugador, tus puntuaciones y posiciones y los datos técnicos necesarios para el servicio. La pantalla de inicio consulta las clasificaciones aunque Vigilia sin fin siga bloqueada. El envío automático de puntuaciones está activado por defecto."
+          },
+          {
+            "type": "p",
+            "html": "Con el envío automático activo, las puntuaciones verificadas de Vigilia sin fin se envían en segundo plano a Google Play Juegos al terminar la partida. Desde el nivel 2, también se envían al guardar y volver al inicio, dejar la aplicación en segundo plano o cerrarla. La puntuación es el nivel más alto alcanzado en esa partida. Su visibilidad depende de tus ajustes de privacidad. Puedes dejar de compartir en el menú de clasificaciones y borrar los datos de este juego en los ajustes de Google Play Juegos. Las partidas guardadas y la clave de verificación permanecen en tu dispositivo. Al iniciar sesión en Google Play Juegos, el juego puede enviar el logro de desbloquear Vigilia sin fin, incluso si lo conseguiste en una partida local anterior."
+          },
+          {
+            "type": "p",
+            "html": "Las puntuaciones y los logros pendientes se guardan en el dispositivo. El envío se reintenta con la última cuenta confirmada o, si no hay ninguna, con la primera que se confirme. Desactivar el envío borra las puntuaciones pendientes. No se pueden retirar las solicitudes ya enviadas. Los logros se sincronizan por separado."
           },
           {
             "type": "p",
@@ -357,8 +369,8 @@
     "heading": "Términos de servicio",
     "subtitle": "Estos términos rigen el uso de la aplicación Mistwick Vigil para Android y del sitio web del juego actual. Léelos antes de instalar, acceder o usar el juego.",
     "meta": [
-      "Versión del documento 1.4",
-      "Vigente desde el 9 de diciembre de 2026",
+      "Versión del documento 1.5",
+      "Vigente desde el 15 de diciembre de 2026",
       "Se aplica a la aplicación de Android y a este sitio web."
     ],
     "tocTitle": "En esta página",
@@ -440,7 +452,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Las configuraciones, los desbloqueos, los mejores resultados y otros avances admitidos se almacenan localmente en el dispositivo actual. No se sincronizan automáticamente con una cuenta o servicio en la nube y el desarrollador no puede restaurarlos desde un servidor de juego."
+            "html": "Los ajustes y la partida se guardan en el dispositivo. Google Play Juegos puede sincronizar puntuaciones y logros, pero no restaurar la partida. Borrar los datos de la aplicación o desinstalarla elimina las partidas guardadas."
           },
           {
             "type": "p",
@@ -455,7 +467,15 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Las clasificaciones y los documentos legales en línea requieren conexión. El envío automático de puntuaciones está activado por defecto. Si esta opción está activada, hay conexión a Internet y has iniciado sesión en Google Play Juegos, el juego envía automáticamente a la clasificación las puntuaciones de las partidas de Vigilia sin fin completadas y verificadas. La puntuación es el nivel más alto alcanzado en esa partida. Puedes desactivar el envío automático en el menú Clasificaciones del juego. Las partidas que no superen las comprobaciones locales o se hayan jugado antes de su introducción pueden quedar fuera de la clasificación. Se aplican los términos y los ajustes de privacidad de Google. Al iniciar sesión en Google Play Juegos, el juego puede enviar el logro de desbloquear Vigilia sin fin, incluso si lo conseguiste en una partida local anterior."
+            "html": "Las clasificaciones y los documentos legales en línea requieren conexión. El envío automático de puntuaciones está activado por defecto."
+          },
+          {
+            "type": "p",
+            "html": "Con el envío automático activo, las puntuaciones verificadas de Vigilia sin fin se envían en segundo plano a Google Play Juegos al terminar la partida. Desde el nivel 2, también se envían al guardar y volver al inicio, dejar la aplicación en segundo plano o cerrarla. La puntuación es el nivel más alto alcanzado en esa partida. Puedes desactivar el envío automático en el menú Clasificaciones del juego. Las partidas que no superen las comprobaciones locales o se hayan jugado antes de su introducción pueden quedar fuera de la clasificación. Se aplican los términos y los ajustes de privacidad de Google. Al iniciar sesión en Google Play Juegos, el juego puede enviar el logro de desbloquear Vigilia sin fin, incluso si lo conseguiste en una partida local anterior."
+          },
+          {
+            "type": "p",
+            "html": "Las puntuaciones y los logros pendientes se guardan en el dispositivo. El envío se reintenta con la última cuenta confirmada o, si no hay ninguna, con la primera que se confirme. Desactivar el envío borra las puntuaciones pendientes. No se pueden retirar las solicitudes ya enviadas. Los logros se sincronizan por separado."
           },
           {
             "type": "p",

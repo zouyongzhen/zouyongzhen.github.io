@@ -93,11 +93,11 @@
         },
         {
           "title": "Make trade-offs in the horde",
-          "text": "Collect experience and gear, then choose blessings that gradually shape a build around your weapon and situation."
+          "text": "Collect experience, potions, shields and magnets. Choose a blessing as you level up."
         },
         {
           "title": "Break through the guard battle",
-          "text": "Defeat every guard in the arena to break the stage lock. Clear the final battle to complete the route."
+          "text": "You can level up during a guardian fight. Defeat every guardian to complete the route."
         }
       ]
     },
@@ -137,11 +137,11 @@
         },
         {
           "label": "Local saves",
-          "html": "<p>Settings, unlocks, and progress stay on your device. Clearing app storage or uninstalling the app removes them; they are not synchronized to the cloud.</p>"
+          "html": "<p>Your settings and saved run stay on this device. Google Play Games can sync scores and achievements, but cannot restore a run. Clearing app storage or uninstalling the game removes local saves.</p>"
         },
         {
           "label": "Network use",
-          "html": "<p>Core gameplay works offline. Opening the remotely hosted privacy policy or terms requires an internet connection.</p>"
+          "html": "<p>You can play offline. Opening legal pages and checking leaderboards require internet access. Scores and achievements are sent when you are online and signed in to the matching Google Play Games account.</p>"
         },
         {
           "label": "Legal & privacy",
@@ -164,8 +164,8 @@
     "heading": "Privacy policy",
     "subtitle": "This policy explains what the current Mistwick Vigil app stores on your device, how it selects the initial language, and what happens when you open this remotely hosted page.",
     "meta": [
-      "Document version 1.4",
-      "Effective December 9, 2026",
+      "Document version 1.5",
+      "Effective December 15, 2026",
       "Applies to the Android app and this website"
     ],
     "tocTitle": "On this page",
@@ -185,7 +185,7 @@
           },
           {
             "type": "callout",
-            "html": "<strong>In short:</strong> Core play and saves stay on your device. Verified Endless Watch scores are sent to Google Play Games automatically by default. You can turn off automatic submission in the in-game Leaderboards menu."
+            "html": "<strong>In short:</strong> Core play and saves stay on your device. Verified Endless Watch scores are sent to Google Play Games automatically by default. From realm 2, this also happens when you save and return home, switch apps or exit. You can turn off automatic submission in the in-game Leaderboards menu."
           }
         ]
       },
@@ -209,6 +209,10 @@
           {
             "type": "p",
             "html": "This information is used only to provide and restore local app functionality. It is not a remote account profile. The current game does not ask you to provide your name, precise location, contacts, photos, or payment details."
+          },
+          {
+            "type": "p",
+            "html": "The device stores the player ID and pending submissions. After a temporary failure the game retries after 5 seconds, 30 seconds and 2 minutes. Unsent items can resume when you reconnect or reopen the game."
           }
         ]
       },
@@ -253,7 +257,15 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Google Play Games may sign you in automatically using an existing Play Games profile and process your player ID, scores and ranks, and device and diagnostic information to operate the service. The home screen requests leaderboard data even before Endless Watch is unlocked. Automatic score submission is on by default. If it is enabled when you are online and signed in to Google Play Games, the game automatically submits verified scores from completed Endless Watch runs to the leaderboard. The score is the highest realm reached in that run. Visibility depends on your Play Games privacy settings. You can turn sharing off in the leaderboard menu and delete this game's Play Games data in Google Play Games settings. Save data and its verification key stay on your device. When you sign in to Google Play Games, the game can send your Endless Watch unlock as an achievement, including unlocks from earlier local progress."
+            "html": "Google Play Games may sign you in automatically using an existing Play Games profile and process your player ID, scores and ranks, and device and diagnostic information to operate the service. The home screen requests leaderboard data even before Endless Watch is unlocked. Automatic score submission is on by default."
+          },
+          {
+            "type": "p",
+            "html": "With auto-submit on, verified Endless Watch scores go to Google Play Games in the background at the end of a run. From realm 2, this also happens when you save and return home, switch apps or exit. The score is the highest realm reached in that run. Visibility depends on your Play Games privacy settings. You can turn sharing off in the leaderboard menu and delete this game's Play Games data in Google Play Games settings. Save data and its verification key stay on your device. When you sign in to Google Play Games, the game can send your Endless Watch unlock as an achievement, including unlocks from earlier local progress."
+          },
+          {
+            "type": "p",
+            "html": "Pending scores and achievements are saved on this device and retried automatically with the last confirmed account, or the first account confirmed if none is known. Turning off auto-submit clears unsent scores. Requests already sent cannot be withdrawn. Achievements sync separately."
           },
           {
             "type": "p",
@@ -357,8 +369,8 @@
     "heading": "Terms of service",
     "subtitle": "These terms govern your use of the current Mistwick Vigil Android app and game website. Please read them before installing, accessing, or using the game.",
     "meta": [
-      "Document version 1.4",
-      "Effective December 9, 2026",
+      "Document version 1.5",
+      "Effective December 15, 2026",
       "Applies to the Android app and this website"
     ],
     "tocTitle": "On this page",
@@ -440,7 +452,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Settings, unlocks, best results, and other supported progress are stored locally on the current device. They are not automatically synchronized to an account or cloud service, and the developer cannot restore them from a gameplay server."
+            "html": "Your settings and saved run stay on this device. Google Play Games can sync scores and achievements, but cannot restore a run. Clearing app storage or uninstalling the game removes local saves."
           },
           {
             "type": "p",
@@ -455,7 +467,15 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Viewing the online leaderboards and opening hosted legal pages require a network connection. Automatic score submission is on by default. If it is enabled when you are online and signed in to Google Play Games, the game automatically submits verified scores from completed Endless Watch runs to the leaderboard. The score is the highest realm reached in that run. You can turn off automatic submission in the in-game Leaderboards menu. Runs that fail local checks, as well as results earned before verification was available, may be excluded. Google Play Games is subject to Google's terms and privacy settings. When you sign in to Google Play Games, the game can send your Endless Watch unlock as an achievement, including unlocks from earlier local progress."
+            "html": "Viewing the online leaderboards and opening hosted legal pages require a network connection. Automatic score submission is on by default."
+          },
+          {
+            "type": "p",
+            "html": "With auto-submit on, verified Endless Watch scores go to Google Play Games in the background at the end of a run. From realm 2, this also happens when you save and return home, switch apps or exit. The score is the highest realm reached in that run. You can turn off automatic submission in the in-game Leaderboards menu. Runs that fail local checks, as well as results earned before verification was available, may be excluded. Google Play Games is subject to Google's terms and privacy settings. When you sign in to Google Play Games, the game can send your Endless Watch unlock as an achievement, including unlocks from earlier local progress."
+          },
+          {
+            "type": "p",
+            "html": "Pending scores and achievements are saved on this device and retried automatically with the last confirmed account, or the first account confirmed if none is known. Turning off auto-submit clears unsent scores. Requests already sent cannot be withdrawn. Achievements sync separately."
           },
           {
             "type": "p",

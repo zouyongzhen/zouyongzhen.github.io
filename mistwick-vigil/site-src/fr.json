@@ -93,11 +93,11 @@
         },
         {
           "title": "Faites des compromis dans la horde",
-          "text": "Collectez de l'expérience et de l'équipement, puis choisissez des bénédictions qui façonnent progressivement une construction autour de votre arme et de votre situation."
+          "text": "Récupérez de l’expérience, des potions, des boucliers et des aimants. Choisissez une bénédiction à chaque niveau."
         },
         {
           "title": "Brisez la bataille des gardes",
-          "text": "Battez tous les gardes de l'arène pour briser le verrou de la scène. Terminez la bataille finale pour terminer l'itinéraire."
+          "text": "Vous pouvez gagner des niveaux en combattant les gardiens. Battez-les tous pour terminer le parcours."
         }
       ]
     },
@@ -137,11 +137,11 @@
         },
         {
           "label": "Sauvegardes locales",
-          "html": "<p>Les paramètres, les déverrouillages et la progression restent sur votre appareil. Effacer le stockage de l'application ou désinstaller l'application les supprime ; ils ne sont pas synchronisés avec le cloud.</p>"
+          "html": "<p>Les réglages et la sauvegarde restent sur cet appareil. Google Play Jeux peut synchroniser les scores et les succès, mais ne permet pas de restaurer une partie. Effacer les données de l’application ou la désinstaller supprime les sauvegardes locales.</p>"
         },
         {
           "label": "Utilisation du réseau",
-          "html": "<p>Le gameplay principal fonctionne hors ligne. L'ouverture de la politique de confidentialité ou des conditions d'utilisation hébergées à distance nécessite une connexion Internet.</p>"
+          "html": "<p>Vous pouvez jouer hors ligne. Les classements et les documents juridiques nécessitent Internet. L’envoi des scores et la synchronisation des succès nécessitent une connexion à Internet et au compte Google Play Jeux correspondant.</p>"
         },
         {
           "label": "Mentions légales et confidentialité",
@@ -164,8 +164,8 @@
     "heading": "Politique de confidentialité",
     "subtitle": "Cette politique explique ce que l'application Mistwick Vigil actuelle stocke sur votre appareil, comment elle sélectionne la langue initiale et ce qui se passe lorsque vous ouvrez cette page hébergée à distance.",
     "meta": [
-      "Version du document 1.4",
-      "En vigueur le 9 décembre 2026",
+      "Version du document 1.5",
+      "En vigueur le 15 décembre 2026",
       "S'applique à l'application Android et à ce site Web"
     ],
     "tocTitle": "Sur cette page",
@@ -185,7 +185,7 @@
           },
           {
             "type": "callout",
-            "html": "<strong>En bref :</strong> Le jeu principal et les sauvegardes restent sur votre appareil. Par défaut, les scores vérifiés de Veille sans fin sont envoyés automatiquement à Google Play Jeux. Vous pouvez désactiver l’envoi automatique dans le menu Classements du jeu."
+            "html": "<strong>En bref :</strong> Le jeu principal et les sauvegardes restent sur votre appareil. Par défaut, les scores vérifiés de Veille sans fin sont envoyés automatiquement à Google Play Jeux. Dès le niveau 2, ils sont aussi envoyés quand vous sauvegardez et revenez à l’accueil, passez l’application en arrière-plan ou la quittez. Vous pouvez désactiver l’envoi automatique dans le menu Classements du jeu."
           }
         ]
       },
@@ -209,6 +209,10 @@
           {
             "type": "p",
             "html": "Ces informations sont utilisées uniquement pour fournir et restaurer les fonctionnalités de l'application locale. Ce n'est pas un profil de compte distant. Le jeu actuel ne vous demande pas de fournir votre nom, votre emplacement précis, vos contacts, vos photos ou vos détails de paiement."
+          },
+          {
+            "type": "p",
+            "html": "L’appareil conserve l’identifiant du joueur et les envois en attente. Après une erreur temporaire, le jeu réessaie après 5 secondes, 30 secondes puis 2 minutes. Les envois peuvent reprendre au retour de la connexion ou à la réouverture du jeu."
           }
         ]
       },
@@ -253,7 +257,15 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Google Play Jeux peut vous connecter avec votre profil existant et traiter votre identifiant de joueur, vos scores et classements ainsi que des données techniques nécessaires au service. L’accueil consulte les classements même si Veille sans fin est verrouillée. L’envoi automatique des scores est activé par défaut. Si cette option est activée, que vous êtes en ligne et que vous êtes connecté à Google Play Jeux, le jeu envoie automatiquement au classement les scores des parties de Veille sans fin terminées et vérifiées. Le score correspond au niveau le plus élevé atteint pendant la partie. Leur visibilité dépend de vos paramètres de confidentialité. Vous pouvez désactiver le partage dans le menu des classements et effacer les données de ce jeu dans les paramètres Google Play Jeux. Les sauvegardes et la clé de vérification restent sur votre appareil. Lorsque vous vous connectez à Google Play Jeux, le jeu peut transmettre le succès de déblocage de la Veille sans fin, y compris si vous l’avez déjà débloquée dans une sauvegarde locale."
+            "html": "Google Play Jeux peut vous connecter avec votre profil existant et traiter votre identifiant de joueur, vos scores et classements ainsi que des données techniques nécessaires au service. L’accueil consulte les classements même si Veille sans fin est verrouillée. L’envoi automatique des scores est activé par défaut."
+          },
+          {
+            "type": "p",
+            "html": "Si l’envoi automatique est activé, les scores vérifiés de Veille sans fin sont envoyés en arrière-plan à Google Play Jeux en fin de partie. Dès le niveau 2, ils sont aussi envoyés quand vous sauvegardez et revenez à l’accueil, passez l’application en arrière-plan ou la quittez. Le score correspond au niveau le plus élevé atteint pendant la partie. Leur visibilité dépend de vos paramètres de confidentialité. Vous pouvez désactiver le partage dans le menu des classements et effacer les données de ce jeu dans les paramètres Google Play Jeux. Les sauvegardes et la clé de vérification restent sur votre appareil. Lorsque vous vous connectez à Google Play Jeux, le jeu peut transmettre le succès de déblocage de la Veille sans fin, y compris si vous l’avez déjà débloquée dans une sauvegarde locale."
+          },
+          {
+            "type": "p",
+            "html": "Les scores et succès en attente sont conservés sur l’appareil. L’envoi est réessayé automatiquement avec le dernier compte confirmé ou, à défaut, le premier compte que vous confirmerez. Désactiver l’envoi efface les scores en attente. Les demandes déjà envoyées sont irrévocables. Les succès sont synchronisés séparément."
           },
           {
             "type": "p",
@@ -357,8 +369,8 @@
     "heading": "Conditions d'utilisation",
     "subtitle": "Ces conditions régissent votre utilisation de l’application Android et du site Web du jeu Mistwick Vigil actuels. Veuillez les lire avant d'installer, d'accéder ou d'utiliser le jeu.",
     "meta": [
-      "Version du document 1.4",
-      "En vigueur le 9 décembre 2026",
+      "Version du document 1.5",
+      "En vigueur le 15 décembre 2026",
       "S'applique à l'application Android et à ce site Web"
     ],
     "tocTitle": "Sur cette page",
@@ -440,7 +452,7 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Les paramètres, les déverrouillages, les meilleurs résultats et autres progrès pris en charge sont stockés localement sur l'appareil actuel. Ils ne sont pas automatiquement synchronisés avec un compte ou un service cloud, et le développeur ne peut pas les restaurer à partir d'un serveur de jeu."
+            "html": "Les réglages et la sauvegarde restent sur cet appareil. Google Play Jeux peut synchroniser les scores et les succès, mais ne permet pas de restaurer une partie. Effacer les données de l’application ou la désinstaller supprime les sauvegardes locales."
           },
           {
             "type": "p",
@@ -455,7 +467,15 @@
         "blocks": [
           {
             "type": "p",
-            "html": "Les classements et les documents juridiques en ligne nécessitent une connexion. L’envoi automatique des scores est activé par défaut. Si cette option est activée, que vous êtes en ligne et que vous êtes connecté à Google Play Jeux, le jeu envoie automatiquement au classement les scores des parties de Veille sans fin terminées et vérifiées. Le score correspond au niveau le plus élevé atteint pendant la partie. Vous pouvez désactiver l’envoi automatique dans le menu Classements du jeu. Les parties qui échouent aux contrôles locaux ou jouées avant leur introduction peuvent être exclues. Les conditions et paramètres de confidentialité de Google s’appliquent. Lorsque vous vous connectez à Google Play Jeux, le jeu peut transmettre le succès de déblocage de la Veille sans fin, y compris si vous l’avez déjà débloquée dans une sauvegarde locale."
+            "html": "Les classements et les documents juridiques en ligne nécessitent une connexion. L’envoi automatique des scores est activé par défaut."
+          },
+          {
+            "type": "p",
+            "html": "Si l’envoi automatique est activé, les scores vérifiés de Veille sans fin sont envoyés en arrière-plan à Google Play Jeux en fin de partie. Dès le niveau 2, ils sont aussi envoyés quand vous sauvegardez et revenez à l’accueil, passez l’application en arrière-plan ou la quittez. Le score correspond au niveau le plus élevé atteint pendant la partie. Vous pouvez désactiver l’envoi automatique dans le menu Classements du jeu. Les parties qui échouent aux contrôles locaux ou jouées avant leur introduction peuvent être exclues. Les conditions et paramètres de confidentialité de Google s’appliquent. Lorsque vous vous connectez à Google Play Jeux, le jeu peut transmettre le succès de déblocage de la Veille sans fin, y compris si vous l’avez déjà débloquée dans une sauvegarde locale."
+          },
+          {
+            "type": "p",
+            "html": "Les scores et succès en attente sont conservés sur l’appareil. L’envoi est réessayé automatiquement avec le dernier compte confirmé ou, à défaut, le premier compte que vous confirmerez. Désactiver l’envoi efface les scores en attente. Les demandes déjà envoyées sont irrévocables. Les succès sont synchronisés séparément."
           },
           {
             "type": "p",
